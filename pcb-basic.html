@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PCB Basic Projects - Sudhar Embedded Academy</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/themes.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40">
+                    <rect x="8" y="8" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" rx="2"/>
+                    <circle cx="12" cy="12" r="1.5" fill="currentColor"/>
+                    <circle cx="28" cy="12" r="1.5" fill="currentColor"/>
+                    <circle cx="12" cy="28" r="1.5" fill="currentColor"/>
+                    <circle cx="28" cy="28" r="1.5" fill="currentColor"/>
+                    <path d="M 12 12 L 20 20 M 28 12 L 20 20 M 20 20 L 12 28 M 20 20 L 28 28" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                </svg>
+                <span>Sudhar Embedded Academy</span>
+            </div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Enroll Now</a></li>
+            </ul>
+            <button class="theme-toggle" onclick="cycleTheme()" title="Change Theme">
+                <span class="theme-icon">🎨</span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="breadcrumb">
+            <a href="index.html">Home</a> / <a href="pcb.html">PCB Design</a> / Basic Projects
+        </div>
+
+        <section class="hero-section">
+            <h1 class="gradient-text">PCB Basic Projects</h1>
+            <p class="subtitle">Learn fundamental PCB design with hands-on beginner-friendly projects</p>
+        </section>
+
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image">💡</div>
+                <h3>555 Timer LED Blinker</h3>
+                <p>Classic astable multivibrator circuit on custom PCB</p>
+                <a href="projects/pcb-555-blinker.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🔊</div>
+                <h3>Audio Amplifier PCB</h3>
+                <p>LM386 based small audio amplifier circuit board</p>
+                <a href="projects/pcb-audio-amp.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">⚡</div>
+                <h3>5V Power Supply</h3>
+                <p>7805 voltage regulator based power supply PCB</p>
+                <a href="projects/pcb-power-supply.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🌡️</div>
+                <h3>Temperature Sensor Board</h3>
+                <p>LM35 temperature sensor with LED indicator</p>
+                <a href="projects/pcb-temp-sensor.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">💡</div>
+                <h3>Clap Switch Circuit</h3>
+                <p>Sound-activated relay switch PCB design</p>
+                <a href="projects/pcb-clap-switch.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🔋</div>
+                <h3>Battery Charger PCB</h3>
+                <p>Simple Li-ion/NiMH battery charger circuit</p>
+                <a href="projects/pcb-battery-charger.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">📡</div>
+                <h3>IR Remote Receiver</h3>
+                <p>TSOP IR receiver circuit board design</p>
+                <a href="projects/pcb-ir-receiver.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🚨</div>
+                <h3>Alarm System PCB</h3>
+                <p>Simple burglar alarm with PIR sensor</p>
+                <a href="projects/pcb-alarm.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🎵</div>
+                <h3>Musical Bell Circuit</h3>
+                <p>UM66 IC based musical doorbell PCB</p>
+                <a href="projects/pcb-musical-bell.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">💡</div>
+                <h3>LED Chaser Circuit</h3>
+                <p>4017 decade counter LED chaser effect</p>
+                <a href="projects/pcb-led-chaser.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🌙</div>
+                <h3>Automatic Night Light</h3>
+                <p>LDR-based automatic light control PCB</p>
+                <a href="projects/pcb-night-light.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🔊</div>
+                <h3>Intercom System PCB</h3>
+                <p>Simple two-way audio intercom circuit</p>
+                <a href="projects/pcb-intercom.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">⏰</div>
+                <h3>Digital Clock Module</h3>
+                <p>7-segment display based clock circuit</p>
+                <a href="projects/pcb-clock.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🌊</div>
+                <h3>Water Level Indicator</h3>
+                <p>Simple water level detection using probes</p>
+                <a href="projects/pcb-water-level.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🔦</div>
+                <h3>Emergency Light PCB</h3>
+                <p>Automatic emergency LED light with battery backup</p>
+                <a href="projects/pcb-emergency-light.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🎮</div>
+                <h3>Game Controller PCB</h3>
+                <p>Simple button-based game controller board</p>
+                <a href="projects/pcb-game-controller.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">📻</div>
+                <h3>FM Radio Receiver</h3>
+                <p>TDA7000 based FM radio circuit board</p>
+                <a href="projects/pcb-fm-radio.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🔌</div>
+                <h3>USB Power Bank PCB</h3>
+                <p>Simple USB power bank with charging circuit</p>
+                <a href="projects/pcb-power-bank.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🌡️</div>
+                <h3>Fan Speed Controller</h3>
+                <p>Temperature-based automatic fan speed control</p>
+                <a href="projects/pcb-fan-controller.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🎛️</div>
+                <h3>Arduino Nano Shield</h3>
+                <p>Custom breakout shield for Arduino Nano projects</p>
+                <a href="projects/pcb-nano-shield.html" class="btn-primary">View Project</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Sudhar Embedded Academy. All rights reserved.</p>
+            <p class="tagline">Learn. Build. Innovate.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/theme.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Robotics Projects - Sudhar Embedded Academy</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/themes.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-container">
+                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="8" y="8" width="24" height="24" rx="2" stroke="currentColor" stroke-width="2"/>
+                    <circle cx="14" cy="14" r="1.5" fill="currentColor"/>
+                    <circle cx="26" cy="14" r="1.5" fill="currentColor"/>
+                    <circle cx="14" cy="26" r="1.5" fill="currentColor"/>
+                    <circle cx="26" cy="26" r="1.5" fill="currentColor"/>
+                    <path d="M14 14 L26 26 M26 14 L14 26" stroke="currentColor" stroke-width="1"/>
+                </svg>
+                <div class="logo-text">
+                    <span class="company-name">Sudhar Embedded Academy</span>
+                    <span class="tagline">Learn. Build. Innovate.</span>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Login/Enroll</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+                <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <circle cx="12" cy="12" r="5"/>
+                    <line x1="12" y1="1" x2="12" y2="3"/>
+                    <line x1="12" y1="21" x2="12" y2="23"/>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                    <line x1="1" y1="12" x2="3" y2="12"/>
+                    <line x1="21" y1="12" x2="23" y2="12"/>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <div class="breadcrumb">
+        <a href="index.html">Home</a> > <a href="robotics.html">Robotics</a> > <span>Advanced Projects</span>
+    </div>
+
+    <main class="container">
+        <div class="topic-header">
+            <h1>🚀 Advanced Robotics Projects</h1>
+            <p class="topic-description">50 Professional-Level Projects for Mastering Robotics</p>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-number">01</div>
+                <h3>Self-Balancing Robot (PID)</h3>
+                <p>Two-wheeled robot balances itself using MPU6050 and PID control.</p>
+                <div class="project-tags">
+                    <span class="tag">PID</span>
+                    <span class="tag">IMU</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">02</div>
+                <h3>SLAM Navigation Robot</h3>
+                <p>Autonomous mapping and navigation using LIDAR and ROS.</p>
+                <div class="project-tags">
+                    <span class="tag">LIDAR</span>
+                    <span class="tag">ROS</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">03</div>
+                <h3>Humanoid Robot with AI</h3>
+                <p>Walking humanoid with voice recognition and face detection.</p>
+                <div class="project-tags">
+                    <span class="tag">AI</span>
+                    <span class="tag">Computer Vision</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">04</div>
+                <h3>6-DOF Robot Arm</h3>
+                <p>Industrial-grade manipulator with inverse kinematics control.</p>
+                <div class="project-tags">
+                    <span class="tag">Kinematics</span>
+                    <span class="tag">Manipulation</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">05</div>
+                <h3>Swarm Robotics System</h3>
+                <p>Multiple robots coordinate using distributed algorithms.</p>
+                <div class="project-tags">
+                    <span class="tag">Swarm</span>
+                    <span class="tag">Multi-Agent</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">06</div>
+                <h3>Quadruped Walking Robot</h3>
+                <p>Four-legged robot with gait generation and terrain adaptation.</p>
+                <div class="project-tags">
+                    <span class="tag">Legged</span>
+                    <span class="tag">Gait</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">07</div>
+                <h3>Autonomous Drone</h3>
+                <p>Quadcopter with GPS waypoint navigation and obstacle avoidance.</p>
+                <div class="project-tags">
+                    <span class="tag">Drone</span>
+                    <span class="tag">GPS</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">08</div>
+                <h3>Object Detection Robot</h3>
+                <p>Mobile robot with YOLO object detection using Raspberry Pi.</p>
+                <div class="project-tags">
+                    <span class="tag">YOLO</span>
+                    <span class="tag">Deep Learning</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">09</div>
+                <h3>Telepresence Robot</h3>
+                <p>Remote-controlled robot with video streaming and two-way audio.</p>
+                <div class="project-tags">
+                    <span class="tag">Streaming</span>
+                    <span class="tag">Telepresence</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">10</div>
+                <h3>Robotic Warehouse System</h3>
+                <p>Automated goods retrieval using AGVs and inventory management.</p>
+                <div class="project-tags">
+                    <span class="tag">AGV</span>
+                    <span class="tag">Automation</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">11</div>
+                <h3>Voice Assistant Robot</h3>
+                <p>Mobile robot with natural language processing and responses.</p>
+                <div class="project-tags">
+                    <span class="tag">NLP</span>
+                    <span class="tag">Speech</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">12</div>
+                <h3>Robotic Arm with Vision</h3>
+                <p>Pick and place objects identified by camera using OpenCV.</p>
+                <div class="project-tags">
+                    <span class="tag">Vision</span>
+                    <span class="tag">OpenCV</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">13</div>
+                <h3>Hexapod Spider Robot</h3>
+                <p>Six-legged robot with adaptive walking on uneven terrain.</p>
+                <div class="project-tags">
+                    <span class="tag">Hexapod</span>
+                    <span class="tag">18 Servos</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">14</div>
+                <h3>Underwater ROV</h3>
+                <p>Remotely operated vehicle for underwater exploration.</p>
+                <div class="project-tags">
+                    <span class="tag">Marine</span>
+                    <span class="tag">ROV</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">15</div>
+                <h3>Social Robot with Emotions</h3>
+                <p>Robot displays emotions using LED matrix and responds to humans.</p>
+                <div class="project-tags">
+                    <span class="tag">HRI</span>
+                    <span class="tag">Emotions</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">16</div>
+                <h3>Autonomous Lawn Mower</h3>
+                <p>GPS-guided mower with boundary detection and scheduling.</p>
+                <div class="project-tags">
+                    <span class="tag">Autonomous</span>
+                    <span class="tag">GPS</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">17</div>
+                <h3>Ball Tracking Robot</h3>
+                <p>Robot follows colored ball using computer vision and PID.</p>
+                <div class="project-tags">
+                    <span class="tag">Tracking</span>
+                    <span class="tag">PID</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">18</div>
+                <h3>Delta Robot Manipulator</h3>
+                <p>High-speed parallel robot for pick-and-place operations.</p>
+                <div class="project-tags">
+                    <span class="tag">Delta</span>
+                    <span class="tag">High Speed</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">19</div>
+                <h3>Robot Soccer Player</h3>
+                <p>Compete in RoboCup with ball detection and strategy algorithms.</p>
+                <div class="project-tags">
+                    <span class="tag">Competition</span>
+                    <span class="tag">Strategy</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">20</div>
+                <h3>Exoskeleton Arm Assist</h3>
+                <p>Wearable robotic arm for strength augmentation.</p>
+                <div class="project-tags">
+                    <span class="tag">Exoskeleton</span>
+                    <span class="tag">Assistive</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">21</div>
+                <h3>3D Printing Robot</h3>
+                <p>Mobile robot with mounted 3D printer for on-site construction.</p>
+                <div class="project-tags">
+                    <span class="tag">3D Print</span>
+                    <span class="tag">Construction</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">22</div>
+                <h3>Sign Language Translator</h3>
+                <p>Robot recognizes sign language and converts to speech.</p>
+                <div class="project-tags">
+                    <span class="tag">ML</span>
+                    <span class="tag">Accessibility</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">23</div>
+                <h3>Agricultural Robot</h3>
+                <p>Plant health monitoring and automated watering system.</p>
+                <div class="project-tags">
+                    <span class="tag">Agriculture</span>
+                    <span class="tag">IoT</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">24</div>
+                <h3>Robotic Fish</h3>
+                <p>Biomimetic underwater robot with fish-like swimming motion.</p>
+                <div class="project-tags">
+                    <span class="tag">Biomimetic</span>
+                    <span class="tag">Underwater</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">25</div>
+                <h3>Industrial Conveyor System</h3>
+                <p>Automated sorting and quality inspection on assembly line.</p>
+                <div class="project-tags">
+                    <span class="tag">Industrial</span>
+                    <span class="tag">QC</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">26</div>
+                <h3>Autonomous Security Robot</h3>
+                <p>Patrol robot with face recognition and intruder detection.</p>
+                <div class="project-tags">
+                    <span class="tag">Security</span>
+                    <span class="tag">Patrol</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">27</div>
+                <h3>Soft Gripper Robot</h3>
+                <p>Pneumatic soft gripper for handling delicate objects.</p>
+                <div class="project-tags">
+                    <span class="tag">Soft Robotics</span>
+                    <span class="tag">Pneumatic</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">28</div>
+                <h3>Path Planning Robot</h3>
+                <p>A* and Dijkstra algorithms for optimal navigation.</p>
+                <div class="project-tags">
+                    <span class="tag">Algorithms</span>
+                    <span class="tag">Planning</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">29</div>
+                <h3>Gesture Recognition Robot</h3>
+                <p>Interprets hand gestures using camera and ML models.</p>
+                <div class="project-tags">
+                    <span class="tag">Gestures</span>
+                    <span class="tag">ML</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">30</div>
+                <h3>ROS Navigation Stack</h3>
+                <p>Full autonomous navigation with mapping and localization.</p>
+                <div class="project-tags">
+                    <span class="tag">ROS</span>
+                    <span class="tag">Navigation</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">31</div>
+                <h3>Robotic Bartender</h3>
+                <p>Automated drink mixing with recipe database and precision.</p>
+                <div class="project-tags">
+                    <span class="tag">Service</span>
+                    <span class="tag">Precision</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">32</div>
+                <h3>Collaborative Robot (Cobot)</h3>
+                <p>Safe human-robot interaction for collaborative tasks.</p>
+                <div class="project-tags">
+                    <span class="tag">Cobot</span>
+                    <span class="tag">HRI</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">33</div>
+                <h3>Missile Defense Robot</h3>
+                <p>Turret tracks and intercepts incoming projectiles.</p>
+                <div class="project-tags">
+                    <span class="tag">Tracking</span>
+                    <span class="tag">Defense</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">34</div>
+                <h3>Robotic Hand Prosthetic</h3>
+                <p>EMG-controlled prosthetic hand with individual finger control.</p>
+                <div class="project-tags">
+                    <span class="tag">Medical</span>
+                    <span class="tag">EMG</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">35</div>
+                <h3>Warehouse Inventory Drone</h3>
+                <p>Indoor drone scans barcodes for automated inventory.</p>
+                <div class="project-tags">
+                    <span class="tag">Drone</span>
+                    <span class="tag">Inventory</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">36</div>
+                <h3>Robot Dog (Quadruped)</h3>
+                <p>Boston Dynamics-inspired robot dog with dynamic motion.</p>
+                <div class="project-tags">
+                    <span class="tag">Quadruped</span>
+                    <span class="tag">Dynamic</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">37</div>
+                <h3>Autonomous Parking Robot</h3>
+                <p>Car parking robot with ultrasonic sensors and path planning.</p>
+                <div class="project-tags">
+                    <span class="tag">Parking</span>
+                    <span class="tag">Autonomous</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">38</div>
+                <h3>Medical Supply Delivery Robot</h3>
+                <p>Hospital robot delivers medications to patient rooms.</p>
+                <div class="project-tags">
+                    <span class="tag">Healthcare</span>
+                    <span class="tag">Delivery</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">39</div>
+                <h3>Face Tracking Camera</h3>
+                <p>Pan-tilt system keeps face centered in frame using AI.</p>
+                <div class="project-tags">
+                    <span class="tag">Face Track</span>
+                    <span class="tag">AI</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">40</div>
+                <h3>Robotic Vacuum Cleaner</h3>
+                <p>Autonomous cleaning with room mapping and smart navigation.</p>
+                <div class="project-tags">
+                    <span class="tag">Cleaning</span>
+                    <span class="tag">Mapping</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">41</div>
+                <h3>Bomb Disposal Robot</h3>
+                <p>Remote-controlled robot arm for hazardous material handling.</p>
+                <div class="project-tags">
+                    <span class="tag">Safety</span>
+                    <span class="tag">Remote</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">42</div>
+                <h3>Bipedal Walking Robot</h3>
+                <p>Two-legged humanoid with dynamic balance and walking gait.</p>
+                <div class="project-tags">
+                    <span class="tag">Bipedal</span>
+                    <span class="tag">Balance</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">43</div>
+                <h3>Chess Playing Robot</h3>
+                <p>Robot arm plays chess using computer vision and AI.</p>
+                <div class="project-tags">
+                    <span class="tag">AI</span>
+                    <span class="tag">Game</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">44</div>
+                <h3>Rescue Robot with Sensors</h3>
+                <p>Search and rescue with thermal camera and gas detection.</p>
+                <div class="project-tags">
+                    <span class="tag">Rescue</span>
+                    <span class="tag">Sensors</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">45</div>
+                <h3>Robotic Surveillance System</h3>
+                <p>Multi-camera system with automated threat detection.</p>
+                <div class="project-tags">
+                    <span class="tag">Surveillance</span>
+                    <span class="tag">Multi-Cam</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">46</div>
+                <h3>CNC Drawing Machine</h3>
+                <p>Precision plotter draws images using G-code.</p>
+                <div class="project-tags">
+                    <span class="tag">CNC</span>
+                    <span class="tag">G-code</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">47</div>
+                <h3>Snake Robot</h3>
+                <p>Serpentine robot navigates tight spaces with modular design.</p>
+                <div class="project-tags">
+                    <span class="tag">Snake</span>
+                    <span class="tag">Modular</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">48</div>
+                <h3>Educational Kit Robot</h3>
+                <p>Modular platform for teaching robotics concepts.</p>
+                <div class="project-tags">
+                    <span class="tag">Education</span>
+                    <span class="tag">Modular</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">49</div>
+                <h3>Reinforcement Learning Bot</h3>
+                <p>Robot learns tasks through trial and error using RL.</p>
+                <div class="project-tags">
+                    <span class="tag">RL</span>
+                    <span class="tag">Learning</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">50</div>
+                <h3>Multi-Robot Formation</h3>
+                <p>Coordinated formation control for multiple robots.</p>
+                <div class="project-tags">
+                    <span class="tag">Formation</span>
+                    <span class="tag">Coordination</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="navigation-buttons">
+            <a href="robotics-basic.html" class="btn btn-secondary">← Basic Projects</a>
+            <a href="robotics.html" class="btn btn-primary">Back to Robotics</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Sudhar Embedded Academy. All rights reserved.</p>
+    </footer>
+
+    <script src="scripts/theme.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>

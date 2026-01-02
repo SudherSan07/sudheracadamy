@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LED Blink Project - Sudhar Embedded Academy</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/themes.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <div class="academy-logo">
+                    <svg class="logo-icon" viewBox="0 0 48 48" fill="none">
+                        <rect x="6" y="6" width="36" height="36" rx="4" stroke="currentColor" stroke-width="2.5" fill="none"/>
+                        <rect x="16" y="16" width="16" height="16" rx="2" fill="currentColor" opacity="0.2"/>
+                        <rect x="18" y="18" width="12" height="12" rx="1" stroke="currentColor" stroke-width="2" fill="none"/>
+                        <line x1="18" y1="10" x2="18" y2="16" stroke="currentColor" stroke-width="2"/>
+                        <line x1="24" y1="10" x2="24" y2="16" stroke="currentColor" stroke-width="2"/>
+                        <line x1="30" y1="10" x2="30" y2="16" stroke="currentColor" stroke-width="2"/>
+                        <line x1="18" y1="32" x2="18" y2="38" stroke="currentColor" stroke-width="2"/>
+                        <line x1="24" y1="32" x2="24" y2="38" stroke="currentColor" stroke-width="2"/>
+                        <line x1="30" y1="32" x2="30" y2="38" stroke="currentColor" stroke-width="2"/>
+                        <line x1="10" y1="18" x2="16" y2="18" stroke="currentColor" stroke-width="2"/>
+                        <line x1="10" y1="24" x2="16" y2="24" stroke="currentColor" stroke-width="2"/>
+                        <line x1="10" y1="30" x2="16" y2="30" stroke="currentColor" stroke-width="2"/>
+                        <line x1="32" y1="18" x2="38" y2="18" stroke="currentColor" stroke-width="2"/>
+                        <line x1="32" y1="24" x2="38" y2="24" stroke="currentColor" stroke-width="2"/>
+                        <line x1="32" y1="30" x2="38" y2="30" stroke="currentColor" stroke-width="2"/>
+                        <circle cx="24" cy="24" r="2" fill="currentColor"/>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <h1>Sudhar Embedded Academy</h1>
+                    <p class="logo-tagline">Learn. Build. Innovate.</p>
+                </div>
+            </div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="login.html" class="nav-link">Login</a>
+            </nav>
+            <div class="theme-toggle">
+                <button id="themeBtn" class="theme-btn">
+                    <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+                <div id="themeMenu" class="theme-menu hidden">
+                    <button class="theme-option" data-theme="light">Light</button>
+                    <button class="theme-option" data-theme="dark">Dark</button>
+                    <button class="theme-option" data-theme="gaming">Gaming</button>
+                    <button class="theme-option" data-theme="glassy">Glassy</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container project-page">
+            <div class="project-header">
+                <a href="embedded.html" style="color: var(--primary); text-decoration: none; display: inline-block; margin-bottom: 1rem;">← Back to Embedded Systems</a>
+                <h2>LED Blink Project</h2>
+                <p class="hero-description">Learn the fundamentals of Arduino programming by making an LED blink</p>
+            </div>
+
+            <!-- Added complete project details with circuit, code, and procedure -->
+            <div class="project-section">
+                <h3>Components Required</h3>
+                <ul class="component-list">
+                    <li>Arduino Uno - 1 piece</li>
+                    <li>LED (Red/Green/Blue) - 1 piece</li>
+                    <li>Resistor 220Ω - 1 piece</li>
+                    <li>Breadboard - 1 piece</li>
+                    <li>Jumper Wires - 2 pieces</li>
+                    <li>USB Cable - 1 piece</li>
+                </ul>
+            </div>
+
+            <div class="project-section">
+                <h3>Circuit Diagram</h3>
+                <img src="/placeholder.svg?height=400&width=700" query="Arduino LED blink circuit diagram breadboard connection" class="project-image">
+                <p style="margin-top: 1rem;"><strong>Connection Details:</strong></p>
+                <ul style="list-style: disc; margin-left: 2rem; margin-top: 0.5rem; line-height: 1.8;">
+                    <li>Connect the LED's positive leg (longer leg/anode) to a 220Ω resistor</li>
+                    <li>Connect the other end of the resistor to Arduino Pin 13</li>
+                    <li>Connect the LED's negative leg (shorter leg/cathode) to Arduino GND</li>
+                    <li>Ensure all connections are secure on the breadboard</li>
+                </ul>
+            </div>
+
+            <div class="project-section">
+                <h3>Arduino Code</h3>
+                <div class="code-block">
+                    <code>
+// LED Blink Program
+// Pin 13 has an LED connected on most Arduino boards
+
+int ledPin = 13;  // LED connected to digital pin 13
+
+void setup() {
+  // Initialize the digital pin as an output
+  pinMode(ledPin, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(ledPin, HIGH);  // Turn the LED on
+  delay(1000);                 // Wait for 1 second (1000 milliseconds)
+  digitalWrite(ledPin, LOW);   // Turn the LED off
+  delay(1000);                 // Wait for 1 second
+}
+
+/* 
+ * How it works:
+ * - setup() runs once when program starts
+ * - pinMode() configures pin 13 as output
+ * - loop() runs repeatedly forever
+ * - digitalWrite(HIGH) sends 5V to pin 13
+ * - digitalWrite(LOW) sends 0V to pin 13
+ * - delay() pauses execution for specified milliseconds
+ */
+                    </code>
+                </div>
+            </div>
+
+            <div class="project-section">
+                <h3>Working Procedure</h3>
+                <ol style="list-style: decimal; margin-left: 2rem; line-height: 2;">
+                    <li><strong>Setup Hardware:</strong> Connect the components as per the circuit diagram on the breadboard</li>
+                    <li><strong>Install Arduino IDE:</strong> Download and install Arduino IDE from arduino.cc</li>
+                    <li><strong>Connect Arduino:</strong> Connect Arduino Uno to computer using USB cable</li>
+                    <li><strong>Select Board:</strong> In Arduino IDE, go to Tools → Board → Arduino Uno</li>
+                    <li><strong>Select Port:</strong> Go to Tools → Port → Select the COM port where Arduino is connected</li>
+                    <li><strong>Copy Code:</strong> Copy the above code into Arduino IDE</li>
+                    <li><strong>Verify Code:</strong> Click the checkmark button to verify/compile the code</li>
+                    <li><strong>Upload Code:</strong> Click the right arrow button to upload code to Arduino</li>
+                    <li><strong>Observe:</strong> The LED should start blinking with 1 second ON and 1 second OFF</li>
+                    <li><strong>Experiment:</strong> Try changing the delay values to make it blink faster or slower</li>
+                </ol>
+            </div>
+
+            <div class="project-section">
+                <h3>How It Works</h3>
+                <p style="line-height: 1.8;">
+                    The Arduino sends a HIGH signal (5V) to pin 13, which lights up the LED. After waiting for 1 second, 
+                    it sends a LOW signal (0V) to turn the LED off. This cycle repeats continuously in the loop() function. 
+                    The 220Ω resistor limits the current flowing through the LED to protect it from burning out.
+                </p>
+                <p style="line-height: 1.8; margin-top: 1rem;">
+                    <strong>Key Concepts:</strong> Digital Output, pinMode(), digitalWrite(), delay(), Loop execution
+                </p>
+            </div>
+
+            <div class="project-section">
+                <h3>Video Tutorial</h3>
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/fCxzA9_kg6s" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+
+            <div class="project-section">
+                <h3>Troubleshooting</h3>
+                <ul style="list-style: disc; margin-left: 2rem; line-height: 1.8;">
+                    <li><strong>LED not blinking:</strong> Check if connections are correct and secure</li>
+                    <li><strong>Upload error:</strong> Verify the correct board and port are selected</li>
+                    <li><strong>LED too dim:</strong> Check resistor value (should be 220Ω, not 2.2kΩ)</li>
+                    <li><strong>LED not lighting:</strong> Check LED polarity (longer leg is positive)</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Sudhar Embedded Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/theme.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>

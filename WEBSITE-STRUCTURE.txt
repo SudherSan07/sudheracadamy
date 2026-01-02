@@ -1,0 +1,91 @@
+SUDHAR EMBEDDED ACADEMY - Complete Website Structure
+====================================================
+
+📁 Website Files Structure:
+---------------------------
+
+ROOT DIRECTORY:
+├── index.html (Home Page)
+├── about.html (About Us Page)
+├── contact.html (Contact Page)
+├── login.html (Login/Enrollment Page)
+│
+├── EMBEDDED SYSTEMS (5 files):
+│   ├── embedded.html (Introduction)
+│   ├── embedded-basic.html (20 Basic Projects)
+│   ├── embedded-advanced.html (50 Advanced Projects)
+│   └── projects/embedded-led-blink.html (Sample Project Page)
+│
+├── IOT (4 files):
+│   ├── iot.html (Introduction)
+│   ├── iot-basic.html (20 Basic Projects)
+│   ├── iot-advanced.html (50 Advanced Projects)
+│
+├── PCB DESIGN (4 files):
+│   ├── pcb.html (Introduction)
+│   ├── pcb-basic.html (20 Basic Projects)
+│   ├── pcb-advanced.html (50 Advanced Projects)
+│
+├── ROBOTICS (4 files):
+│   ├── robotics.html (Introduction)
+│   ├── robotics-basic.html (20 Basic Projects)
+│   ├── robotics-advanced.html (50 Advanced Projects)
+│
+├── 3D MODELING (4 files):
+│   ├── 3d-modeling.html (Introduction)
+│   ├── 3d-modeling-basic.html (20 Basic Projects)
+│   ├── 3d-modeling-advanced.html (50 Advanced Projects)
+│
+├── 📁 styles/
+│   ├── main.css (Main Styles)
+│   └── themes.css (Theme Styles: Light, Dark, Gaming, Glassy)
+│
+├── 📁 scripts/
+│   ├── main.js (Main JavaScript)
+│   └── theme.js (Theme Management)
+│
+└── 📁 Documentation:
+    ├── README.html (Visual Hosting Guide)
+    ├── HOSTING-GUIDE.txt (Text Instructions)
+    └── WEBSITE-STRUCTURE.txt (This file)
+
+
+📊 Content Summary:
+-------------------
+✅ 5 Main Topics: Embedded Systems, IoT, PCB Design, Robotics, 3D Modeling
+✅ Each Topic Has:
+   - Introduction page with components/tools
+   - 20 Basic Projects
+   - 50 Advanced Projects
+✅ Total: 350 Projects across all topics!
+
+🎨 Features:
+------------
+✅ 4 Theme Modes (Light, Dark, Gaming, Glassy)
+✅ Fully Responsive Design
+✅ Mobile-Friendly Navigation
+✅ Smooth Animations
+✅ Contact Forms
+✅ Login/Enrollment System
+✅ Company Branding: "Sudhar Embedded Academy"
+✅ Creative Microchip Logo
+
+🚀 Ready to Host:
+-----------------
+✅ No build process required
+✅ No dependencies needed
+✅ Pure HTML, CSS, JavaScript
+✅ Works on any web hosting service
+✅ Just upload and go live!
+
+📧 Contact Information:
+-----------------------
+Company: Sudhar Embedded Academy
+Tagline: Learn. Build. Innovate.
+Email: sudhersan505@gmail.com
+Phone: +91 9876543210
+Address: 123 Tech Street, Innovation District, Chennai, Tamil Nadu 600001
+LinkedIn: linkedin.com/company/sudhar-embedded-academy
+Instagram: @sudhar_embedded_academy
+
+💡 All files use relative paths and are ready for immediate deployment!

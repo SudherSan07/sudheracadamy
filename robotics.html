@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robotics - Sudhar Embedded Academy</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/themes.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-container">
+                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="8" y="8" width="24" height="24" rx="2" stroke="currentColor" stroke-width="2"/>
+                    <circle cx="14" cy="14" r="1.5" fill="currentColor"/>
+                    <circle cx="26" cy="14" r="1.5" fill="currentColor"/>
+                    <circle cx="14" cy="26" r="1.5" fill="currentColor"/>
+                    <circle cx="26" cy="26" r="1.5" fill="currentColor"/>
+                    <path d="M14 14 L26 26 M26 14 L14 26" stroke="currentColor" stroke-width="1"/>
+                </svg>
+                <div class="logo-text">
+                    <span class="company-name">Sudhar Embedded Academy</span>
+                    <span class="tagline">Learn. Build. Innovate.</span>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Login/Enroll</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+                <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <circle cx="12" cy="12" r="5"/>
+                    <line x1="12" y1="1" x2="12" y2="3"/>
+                    <line x1="12" y1="21" x2="12" y2="23"/>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                    <line x1="1" y1="12" x2="3" y2="12"/>
+                    <line x1="21" y1="12" x2="23" y2="12"/>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <div class="breadcrumb">
+        <a href="index.html">Home</a> > <span>Robotics</span>
+    </div>
+
+    <main class="container">
+        <div class="topic-header">
+            <h1>🤖 Robotics</h1>
+            <p class="topic-description">Explore the exciting world of robotics - from basic motor control to advanced autonomous systems with AI integration</p>
+        </div>
+
+        <section class="intro-section">
+            <h2>What is Robotics?</h2>
+            <p>Robotics combines mechanical engineering, electronics, and computer programming to create machines that can perform tasks autonomously or with guidance. From simple line-following robots to advanced humanoids with AI, robotics is transforming industries including manufacturing, healthcare, agriculture, and space exploration.</p>
+        </section>
+
+        <section class="components-section">
+            <h2>Essential Robotics Components</h2>
+            
+            <div class="component-category">
+                <h3>Controllers & Processors</h3>
+                <div class="component-grid">
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="Arduino Uno">
+                        <h4>Arduino Uno</h4>
+                        <p><strong>Type:</strong> Microcontroller Board</p>
+                        <p><strong>Specs:</strong> ATmega328P, 16MHz, 14 Digital I/O, 6 Analog inputs</p>
+                        <p><strong>Use:</strong> Perfect for beginners, motor control, sensor integration</p>
+                    </div>
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="Raspberry Pi">
+                        <h4>Raspberry Pi 4</h4>
+                        <p><strong>Type:</strong> Single Board Computer</p>
+                        <p><strong>Specs:</strong> Quad-core ARM, up to 8GB RAM, WiFi, Bluetooth</p>
+                        <p><strong>Use:</strong> Vision processing, AI, complex algorithms, ROS</p>
+                    </div>
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="ESP32">
+                        <h4>ESP32</h4>
+                        <p><strong>Type:</strong> WiFi/Bluetooth Microcontroller</p>
+                        <p><strong>Specs:</strong> Dual-core, WiFi, Bluetooth, 520KB RAM</p>
+                        <p><strong>Use:</strong> IoT robots, wireless control, remote monitoring</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="component-category">
+                <h3>Motors & Actuators</h3>
+                <div class="component-grid">
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="DC Motor">
+                        <h4>DC Gear Motor</h4>
+                        <p><strong>Type:</strong> Rotational Motor</p>
+                        <p><strong>Specs:</strong> 6-12V, various RPM and torque options</p>
+                        <p><strong>Use:</strong> Wheels, tracks, simple motion systems</p>
+                    </div>
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="Servo Motor">
+                        <h4>Servo Motor (SG90)</h4>
+                        <p><strong>Type:</strong> Precision Position Control</p>
+                        <p><strong>Specs:</strong> 180° rotation, 4.8-6V, torque 1.8kg/cm</p>
+                        <p><strong>Use:</strong> Robot arms, grippers, pan-tilt mechanisms</p>
+                    </div>
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="Stepper Motor">
+                        <h4>Stepper Motor (NEMA17)</h4>
+                        <p><strong>Type:</strong> Precise Step Control</p>
+                        <p><strong>Specs:</strong> 200 steps/rev, high torque, 12-24V</p>
+                        <p><strong>Use:</strong> 3D printers, CNC, precise positioning</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="component-category">
+                <h3>Sensors</h3>
+                <div class="component-grid">
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="Ultrasonic Sensor">
+                        <h4>Ultrasonic Sensor (HC-SR04)</h4>
+                        <p><strong>Type:</strong> Distance Measurement</p>
+                        <p><strong>Range:</strong> 2cm - 400cm</p>
+                        <p><strong>Use:</strong> Obstacle avoidance, distance mapping</p>
+                    </div>
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="IR Sensor">
+                        <h4>IR Sensor Module</h4>
+                        <p><strong>Type:</strong> Infrared Detection</p>
+                        <p><strong>Range:</strong> 2-30cm adjustable</p>
+                        <p><strong>Use:</strong> Line following, proximity detection</p>
+                    </div>
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="IMU Sensor">
+                        <h4>MPU6050 (IMU)</h4>
+                        <p><strong>Type:</strong> 6-axis Motion Sensor</p>
+                        <p><strong>Features:</strong> 3-axis gyro + 3-axis accelerometer</p>
+                        <p><strong>Use:</strong> Balance, orientation, stabilization</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="component-category">
+                <h3>Motor Drivers & Power</h3>
+                <div class="component-grid">
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="L298N">
+                        <h4>L298N Motor Driver</h4>
+                        <p><strong>Type:</strong> Dual H-Bridge Driver</p>
+                        <p><strong>Specs:</strong> 2 motors, 5-35V, 2A per channel</p>
+                        <p><strong>Use:</strong> DC motor speed & direction control</p>
+                    </div>
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="A4988">
+                        <h4>A4988 Stepper Driver</h4>
+                        <p><strong>Type:</strong> Microstepping Driver</p>
+                        <p><strong>Specs:</strong> Up to 1/16 microstep, 8-35V</p>
+                        <p><strong>Use:</strong> Stepper motor precise control</p>
+                    </div>
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="Battery Pack">
+                        <h4>Li-ion Battery Pack</h4>
+                        <p><strong>Type:</strong> Rechargeable Power</p>
+                        <p><strong>Specs:</strong> 7.4V-11.1V, 2000-5000mAh</p>
+                        <p><strong>Use:</strong> Mobile robot power supply</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="component-category">
+                <h3>Vision & Communication</h3>
+                <div class="component-grid">
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="Camera Module">
+                        <h4>Camera Module</h4>
+                        <p><strong>Type:</strong> Vision Sensor</p>
+                        <p><strong>Options:</strong> Pi Camera, USB webcam, ESP32-CAM</p>
+                        <p><strong>Use:</strong> Computer vision, object detection, navigation</p>
+                    </div>
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="Bluetooth Module">
+                        <h4>Bluetooth Module (HC-05)</h4>
+                        <p><strong>Type:</strong> Wireless Communication</p>
+                        <p><strong>Range:</strong> Up to 10 meters</p>
+                        <p><strong>Use:</strong> Wireless robot control, data transfer</p>
+                    </div>
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="LIDAR">
+                        <h4>LIDAR Sensor</h4>
+                        <p><strong>Type:</strong> Laser Distance Scanner</p>
+                        <p><strong>Range:</strong> 360° scanning, up to 12m</p>
+                        <p><strong>Use:</strong> Mapping, SLAM, autonomous navigation</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects-preview">
+            <h2>🎯 Learning Path</h2>
+            <div class="learning-path">
+                <div class="path-card">
+                    <h3>Basic Projects</h3>
+                    <p>Start your robotics journey with foundational projects</p>
+                    <ul class="project-samples">
+                        <li>Line Following Robot</li>
+                        <li>Obstacle Avoiding Robot</li>
+                        <li>Bluetooth Controlled Car</li>
+                        <li>Robot Arm with Servos</li>
+                        <li>Voice Controlled Robot</li>
+                    </ul>
+                    <a href="robotics-basic.html" class="btn btn-primary">View All 20 Basic Projects →</a>
+                </div>
+                <div class="path-card">
+                    <h3>Advanced Projects</h3>
+                    <p>Build sophisticated autonomous and AI-powered robots</p>
+                    <ul class="project-samples">
+                        <li>Self-Balancing Robot</li>
+                        <li>SLAM Navigation Robot</li>
+                        <li>Humanoid Robot with AI</li>
+                        <li>Swarm Robotics System</li>
+                        <li>Robotic Manipulator (6-DOF)</li>
+                    </ul>
+                    <a href="robotics-advanced.html" class="btn btn-primary">View All 50 Advanced Projects →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Sudhar Embedded Academy. All rights reserved.</p>
+    </footer>
+
+    <script src="scripts/theme.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>

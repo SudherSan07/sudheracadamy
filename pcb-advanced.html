@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PCB Advanced Projects - Sudhar Embedded Academy</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/themes.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40">
+                    <rect x="8" y="8" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" rx="2"/>
+                    <circle cx="12" cy="12" r="1.5" fill="currentColor"/>
+                    <circle cx="28" cy="12" r="1.5" fill="currentColor"/>
+                    <circle cx="12" cy="28" r="1.5" fill="currentColor"/>
+                    <circle cx="28" cy="28" r="1.5" fill="currentColor"/>
+                    <path d="M 12 12 L 20 20 M 28 12 L 20 20 M 20 20 L 12 28 M 20 20 L 28 28" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                </svg>
+                <span>Sudhar Embedded Academy</span>
+            </div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Enroll Now</a></li>
+            </ul>
+            <button class="theme-toggle" onclick="cycleTheme()" title="Change Theme">
+                <span class="theme-icon">🎨</span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="breadcrumb">
+            <a href="index.html">Home</a> / <a href="pcb.html">PCB Design</a> / Advanced Projects
+        </div>
+
+        <section class="hero-section">
+            <h1 class="gradient-text">PCB Advanced Projects</h1>
+            <p class="subtitle">Master professional multi-layer PCB design for complex embedded systems</p>
+        </section>
+
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image">🖥️</div>
+                <h3>STM32 Development Board</h3>
+                <p>4-layer ARM Cortex-M4 board with USB, SD card, LCD interface</p>
+                <a href="projects/pcb-stm32-board.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">📡</div>
+                <h3>RF Module Design</h3>
+                <p>High-frequency 2.4GHz PCB with impedance matching and antenna</p>
+                <a href="projects/pcb-rf-module.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🌐</div>
+                <h3>IoT Gateway Board</h3>
+                <p>Multi-protocol gateway with WiFi, BLE, LoRa, Zigbee</p>
+                <a href="projects/pcb-iot-gateway.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">⚡</div>
+                <h3>High Power Motor Driver</h3>
+                <p>H-bridge motor driver with current sensing and thermal management</p>
+                <a href="projects/pcb-motor-driver.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">📱</div>
+                <h3>USB Type-C PD Controller</h3>
+                <p>USB Power Delivery 3.0 negotiation and charging circuit</p>
+                <a href="projects/pcb-usb-pd.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🔋</div>
+                <h3>Smart BMS 4S Li-ion</h3>
+                <p>Intelligent battery management with balancing and protection</p>
+                <a href="projects/pcb-smart-bms.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">📊</div>
+                <h3>Multi-Channel Data Logger</h3>
+                <p>16-bit ADC with SD card storage and RTC for data logging</p>
+                <a href="projects/pcb-data-logger.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🎛️</div>
+                <h3>Audio DSP Board</h3>
+                <p>Professional audio processing with high-quality DAC/ADC</p>
+                <a href="projects/pcb-audio-dsp.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">📷</div>
+                <h3>Camera Module Interface</h3>
+                <p>High-speed MIPI CSI-2 camera interface board</p>
+                <a href="projects/pcb-camera-interface.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🖥️</div>
+                <h3>Raspberry Pi HAT</h3>
+                <p>Custom HAT with sensors, motor drivers, and display</p>
+                <a href="projects/pcb-rpi-hat.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">⚡</div>
+                <h3>MPPT Solar Charger</h3>
+                <p>Maximum Power Point Tracking solar charge controller</p>
+                <a href="projects/pcb-mppt-solar.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🌡️</div>
+                <h3>Industrial Sensor Interface</h3>
+                <p>4-20mA current loop sensors with isolation</p>
+                <a href="projects/pcb-industrial-sensor.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🔌</div>
+                <h3>Ethernet PHY Module</h3>
+                <p>100BASE-TX Ethernet interface with magnetics</p>
+                <a href="projects/pcb-ethernet.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">📡</div>
+                <h3>GPS/GNSS Receiver Board</h3>
+                <p>Multi-constellation GNSS with active antenna</p>
+                <a href="projects/pcb-gps-gnss.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🎮</div>
+                <h3>Gaming Controller PCB</h3>
+                <p>Advanced controller with haptics, RGB, wireless</p>
+                <a href="projects/pcb-gaming-controller.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🔐</div>
+                <h3>Secure Element Board</h3>
+                <p>Cryptographic co-processor for secure authentication</p>
+                <a href="projects/pcb-secure-element.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">📻</div>
+                <h3>SDR Radio Frontend</h3>
+                <p>Software Defined Radio receiver/transmitter board</p>
+                <a href="projects/pcb-sdr.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🎸</div>
+                <h3>Guitar Effects Pedal PCB</h3>
+                <p>Digital multi-effects processor with analog I/O</p>
+                <a href="projects/pcb-guitar-effects.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🖥️</div>
+                <h3>FPGA Development Board</h3>
+                <p>Xilinx/Altera FPGA with DDR3, HDMI, Ethernet</p>
+                <a href="projects/pcb-fpga-board.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">⚡</div>
+                <h3>Wireless Charging Pad</h3>
+                <p>Qi-compatible 15W wireless charging transmitter</p>
+                <a href="projects/pcb-wireless-charging.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🎥</div>
+                <h3>Video Capture Card</h3>
+                <p>HDMI capture with hardware encoding</p>
+                <a href="projects/pcb-video-capture.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🔊</div>
+                <h3>Class-D Amplifier PCB</h3>
+                <p>High-efficiency 100W stereo amplifier</p>
+                <a href="projects/pcb-class-d-amp.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">📡</div>
+                <h3>LoRa Gateway Board</h3>
+                <p>8-channel LoRaWAN gateway with GPS</p>
+                <a href="projects/pcb-lora-gateway.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🎛️</div>
+                <h3>MIDI Synthesizer PCB</h3>
+                <p>Polyphonic synthesizer with MIDI interface</p>
+                <a href="projects/pcb-midi-synth.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">⚡</div>
+                <h3>3-Phase Inverter Board</h3>
+                <p>Variable frequency drive for AC motor control</p>
+                <a href="projects/pcb-inverter.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🖥️</div>
+                <h3>ESP32-S3 Custom Board</h3>
+                <p>WiFi 6 + BLE 5 with camera and display</p>
+                <a href="projects/pcb-esp32-s3.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">📊</div>
+                <h3>Oscilloscope Frontend</h3>
+                <p>High-speed analog frontend for digital oscilloscope</p>
+                <a href="projects/pcb-oscilloscope.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🔋</div>
+                <h3>Supercapacitor UPS</h3>
+                <p>Fast-charge supercap backup power system</p>
+                <a href="projects/pcb-supercap-ups.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🌐</div>
+                <h3>4G LTE Modem Module</h3>
+                <p>Cellular modem with GPS and SIM card interface</p>
+                <a href="projects/pcb-4g-modem.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🎮</div>
+                <h3>Handheld Gaming Console</h3>
+                <p>Complete portable gaming system PCB</p>
+                <a href="projects/pcb-gaming-console.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">📡</div>
+                <h3>Radar Module PCB</h3>
+                <p>24GHz FMCW radar for distance measurement</p>
+                <a href="projects/pcb-radar.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">⚡</div>
+                <h3>Induction Heater Control</h3>
+                <p>High-frequency induction heating controller</p>
+                <a href="projects/pcb-induction-heater.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🖥️</div>
+                <h3>eInk Display Driver</h3>
+                <p>E-paper display controller with SPI interface</p>
+                <a href="projects/pcb-eink-driver.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🔊</div>
+                <h3>Ultrasonic Transducer Driver</h3>
+                <p>High-voltage driver for ultrasonic cleaning/welding</p>
+                <a href="projects/pcb-ultrasonic-driver.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">📡</div>
+                <h3>NFC Reader/Writer Module</h3>
+                <p>13.56MHz NFC with antenna design</p>
+                <a href="projects/pcb-nfc.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🎛️</div>
+                <h3>LED Matrix Driver Board</h3>
+                <p>64x64 RGB LED matrix controller with PWM</p>
+                <a href="projects/pcb-led-matrix.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">⚡</div>
+                <h3>Power Factor Correction</h3>
+                <p>Active PFC circuit for power supplies</p>
+                <a href="projects/pcb-pfc.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🖥️</div>
+                <h3>AI Edge Computing Board</h3>
+                <p>Neural network accelerator with TPU/NPU</p>
+                <a href="projects/pcb-ai-edge.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">📡</div>
+                <h3>Satellite Transceiver</h3>
+                <p>UHF/VHF satellite communication module</p>
+                <a href="projects/pcb-satellite.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🔋</div>
+                <h3>Fuel Cell Controller</h3>
+                <p>Hydrogen fuel cell management system</p>
+                <a href="projects/pcb-fuel-cell.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🎥</div>
+                <h3>360° Camera Board</h3>
+                <p>Multi-camera synchronization and stitching</p>
+                <a href="projects/pcb-360-camera.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">⚡</div>
+                <h3>Plasma Generator Control</h3>
+                <p>High-voltage plasma generation and control</p>
+                <a href="projects/pcb-plasma.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🖥️</div>
+                <h3>DDR4 Memory Controller</h3>
+                <p>High-speed memory interface with training</p>
+                <a href="projects/pcb-ddr4.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">📡</div>
+                <h3>Phased Array Antenna</h3>
+                <p>Beamforming antenna with phase shifters</p>
+                <a href="projects/pcb-phased-array.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🔊</div>
+                <h3>Parametric Speaker PCB</h3>
+                <p>Ultrasonic directional audio system</p>
+                <a href="projects/pcb-parametric-speaker.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">⚡</div>
+                <h3>Tesla Coil Driver</h3>
+                <p>DRSSTC driver with fiber optic feedback</p>
+                <a href="projects/pcb-tesla-coil.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🖥️</div>
+                <h3>PCIe Card Design</h3>
+                <p>Custom PCIe expansion card with high-speed serial</p>
+                <a href="projects/pcb-pcie-card.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">📡</div>
+                <h3>5G Module Integration</h3>
+                <p>5G modem with mmWave antenna array</p>
+                <a href="projects/pcb-5g-module.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🔋</div>
+                <h3>Bidirectional DC Converter</h3>
+                <p>Regenerative braking and charging system</p>
+                <a href="projects/pcb-bidirectional-dc.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🎛️</div>
+                <h3>Professional Mixing Console</h3>
+                <p>Multi-channel audio mixer with DSP effects</p>
+                <a href="projects/pcb-mixing-console.html" class="btn-primary">View Project</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Sudhar Embedded Academy. All rights reserved.</p>
+            <p class="tagline">Learn. Build. Innovate.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/theme.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>

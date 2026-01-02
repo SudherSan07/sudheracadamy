@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Modeling - Sudhar Embedded Academy</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/themes.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-container">
+                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="8" y="8" width="24" height="24" rx="2" stroke="currentColor" stroke-width="2"/>
+                    <circle cx="14" cy="14" r="1.5" fill="currentColor"/>
+                    <circle cx="26" cy="14" r="1.5" fill="currentColor"/>
+                    <circle cx="14" cy="26" r="1.5" fill="currentColor"/>
+                    <circle cx="26" cy="26" r="1.5" fill="currentColor"/>
+                    <path d="M14 14 L26 26 M26 14 L14 26" stroke="currentColor" stroke-width="1"/>
+                </svg>
+                <div class="logo-text">
+                    <span class="company-name">Sudhar Embedded Academy</span>
+                    <span class="tagline">Learn. Build. Innovate.</span>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Login/Enroll</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+                <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <circle cx="12" cy="12" r="5"/>
+                    <line x1="12" y1="1" x2="12" y2="3"/>
+                    <line x1="12" y1="21" x2="12" y2="23"/>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                    <line x1="1" y1="12" x2="3" y2="12"/>
+                    <line x1="21" y1="12" x2="23" y2="12"/>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <div class="breadcrumb">
+        <a href="index.html">Home</a> > <span>3D Modeling</span>
+    </div>
+
+    <main class="container">
+        <div class="topic-header">
+            <h1>🎨 3D Modeling & Printing</h1>
+            <p class="topic-description">Master 3D design and additive manufacturing for prototyping and product development</p>
+        </div>
+
+        <section class="intro-section">
+            <h2>What is 3D Modeling?</h2>
+            <p>3D modeling is the process of creating three-dimensional digital representations of objects using specialized software. Combined with 3D printing, it enables rapid prototyping, custom part fabrication, and innovative product design. From hobbyist projects to industrial applications, 3D modeling and printing are revolutionizing manufacturing and design workflows.</p>
+        </section>
+
+        <section class="components-section">
+            <h2>Essential 3D Modeling Tools & Software</h2>
+            
+            <div class="component-category">
+                <h3>CAD Software</h3>
+                <div class="component-grid">
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="Fusion 360">
+                        <h4>Fusion 360</h4>
+                        <p><strong>Type:</strong> Parametric CAD</p>
+                        <p><strong>Best For:</strong> Mechanical parts, assemblies, simulations</p>
+                        <p><strong>Platform:</strong> Windows, Mac, Cloud-based</p>
+                    </div>
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="Blender">
+                        <h4>Blender</h4>
+                        <p><strong>Type:</strong> Polygon Modeling & Animation</p>
+                        <p><strong>Best For:</strong> Artistic models, animations, rendering</p>
+                        <p><strong>Platform:</strong> Free, Open Source, All OS</p>
+                    </div>
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="Tinkercad">
+                        <h4>Tinkercad</h4>
+                        <p><strong>Type:</strong> Browser-based Simple CAD</p>
+                        <p><strong>Best For:</strong> Beginners, education, quick prototypes</p>
+                        <p><strong>Platform:</strong> Web-based, Free</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="component-category">
+                <h3>3D Printers</h3>
+                <div class="component-grid">
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="FDM Printer">
+                        <h4>FDM Printer (Ender 3)</h4>
+                        <p><strong>Technology:</strong> Fused Deposition Modeling</p>
+                        <p><strong>Build Volume:</strong> 220x220x250mm</p>
+                        <p><strong>Material:</strong> PLA, ABS, PETG, TPU</p>
+                    </div>
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="Resin Printer">
+                        <h4>Resin Printer (SLA/DLP)</h4>
+                        <p><strong>Technology:</strong> Stereolithography</p>
+                        <p><strong>Resolution:</strong> High detail (25-100 microns)</p>
+                        <p><strong>Material:</strong> UV-cured resins</p>
+                    </div>
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="Industrial Printer">
+                        <h4>Industrial Printer</h4>
+                        <p><strong>Technology:</strong> SLS, MJF, Metal printing</p>
+                        <p><strong>Features:</strong> Large build, high strength</p>
+                        <p><strong>Use:</strong> Production-grade parts</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="component-category">
+                <h3>Slicing Software</h3>
+                <div class="component-grid">
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="Cura">
+                        <h4>Ultimaker Cura</h4>
+                        <p><strong>Type:</strong> FDM Slicer</p>
+                        <p><strong>Features:</strong> Layer-by-layer slicing, support generation</p>
+                        <p><strong>Platform:</strong> Free, Multiple printers</p>
+                    </div>
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="PrusaSlicer">
+                        <h4>PrusaSlicer</h4>
+                        <p><strong>Type:</strong> Advanced FDM Slicer</p>
+                        <p><strong>Features:</strong> Variable layer height, custom supports</p>
+                        <p><strong>Platform:</strong> Free, Open Source</p>
+                    </div>
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="ChiTuBox">
+                        <h4>ChiTuBox</h4>
+                        <p><strong>Type:</strong> Resin Slicer</p>
+                        <p><strong>Features:</strong> Hollow models, auto supports</p>
+                        <p><strong>Platform:</strong> SLA/DLP printers</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="component-category">
+                <h3>Materials & Filaments</h3>
+                <div class="component-grid">
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="PLA Filament">
+                        <h4>PLA Filament</h4>
+                        <p><strong>Type:</strong> Biodegradable Thermoplastic</p>
+                        <p><strong>Temp:</strong> 190-220°C, No heated bed required</p>
+                        <p><strong>Use:</strong> Prototypes, decorative items</p>
+                    </div>
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="ABS Filament">
+                        <h4>ABS Filament</h4>
+                        <p><strong>Type:</strong> Engineering Plastic</p>
+                        <p><strong>Temp:</strong> 230-250°C, Heated bed needed</p>
+                        <p><strong>Use:</strong> Functional parts, high strength</p>
+                    </div>
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="TPU Filament">
+                        <h4>TPU (Flexible)</h4>
+                        <p><strong>Type:</strong> Thermoplastic Polyurethane</p>
+                        <p><strong>Properties:</strong> Rubber-like, elastic, durable</p>
+                        <p><strong>Use:</strong> Gaskets, phone cases, wearables</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="component-category">
+                <h3>Post-Processing Tools</h3>
+                <div class="component-grid">
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="Finishing Tools">
+                        <h4>Finishing Tools</h4>
+                        <p><strong>Includes:</strong> Sandpaper, files, scrapers</p>
+                        <p><strong>Use:</strong> Smooth surfaces, remove support marks</p>
+                        <p><strong>Grits:</strong> 120 to 3000 for fine finish</p>
+                    </div>
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="Painting Supplies">
+                        <h4>Painting & Coating</h4>
+                        <p><strong>Materials:</strong> Primer, acrylic paint, clear coat</p>
+                        <p><strong>Use:</strong> Professional appearance, protection</p>
+                        <p><strong>Techniques:</strong> Airbrushing, hand painting</p>
+                    </div>
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=150&width=200" alt="Smoothing">
+                        <h4>Chemical Smoothing</h4>
+                        <p><strong>Method:</strong> Acetone vapor for ABS</p>
+                        <p><strong>Result:</strong> Glass-like smooth surface</p>
+                        <p><strong>Safety:</strong> Requires ventilation, protection</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects-preview">
+            <h2>🎯 Learning Path</h2>
+            <div class="learning-path">
+                <div class="path-card">
+                    <h3>Basic Projects</h3>
+                    <p>Start with fundamental 3D modeling and printing concepts</p>
+                    <ul class="project-samples">
+                        <li>Custom Keychains & Name Tags</li>
+                        <li>Phone Stand Design</li>
+                        <li>Simple Vase & Container</li>
+                        <li>Replacement Parts Modeling</li>
+                        <li>Personalized Cookie Cutters</li>
+                    </ul>
+                    <a href="3d-modeling-basic.html" class="btn btn-primary">View All 20 Basic Projects →</a>
+                </div>
+                <div class="path-card">
+                    <h3>Advanced Projects</h3>
+                    <p>Master complex modeling, multi-part assemblies, and production</p>
+                    <ul class="project-samples">
+                        <li>Functional Mechanical Assemblies</li>
+                        <li>Multi-Material 3D Printing</li>
+                        <li>Parametric Product Design</li>
+                        <li>Mold Making & Casting</li>
+                        <li>Large-Scale Art Installations</li>
+                    </ul>
+                    <a href="3d-modeling-advanced.html" class="btn btn-primary">View All 50 Advanced Projects →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Sudhar Embedded Academy. All rights reserved.</p>
+    </footer>
+
+    <script src="scripts/theme.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>

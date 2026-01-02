@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IoT Basic Projects - Sudhar Embedded Academy</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/themes.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <svg width="40" height="40" viewBox="0 0 40 40">
+                    <rect x="5" y="5" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" rx="3"/>
+                    <circle cx="12" cy="12" r="2" fill="currentColor"/>
+                    <circle cx="20" cy="12" r="2" fill="currentColor"/>
+                    <circle cx="28" cy="12" r="2" fill="currentColor"/>
+                    <circle cx="12" cy="28" r="2" fill="currentColor"/>
+                    <circle cx="28" cy="28" r="2" fill="currentColor"/>
+                    <path d="M12 12 L20 20 M28 12 L20 20 M12 28 L20 20 M28 28 L20 20" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+                <span>Sudhar Embedded Academy</span>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle">Topics</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="embedded.html">Embedded Systems</a></li>
+                        <li><a href="iot.html" class="active">Internet of Things</a></li>
+                        <li><a href="robotics.html">Robotics</a></li>
+                        <li><a href="pcb.html">PCB Design</a></li>
+                        <li><a href="3d-modeling.html">3D Modeling</a></li>
+                    </ul>
+                </li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html" class="btn-primary">Enroll Now</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section class="page-header">
+            <h1>IoT Basic Projects</h1>
+            <p>20 beginner-friendly IoT projects to start your journey</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / 
+                <a href="iot.html">IoT</a> / 
+                <span>Basic Projects</span>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/3b82f6/ffffff?text=1.+WiFi+LED" alt="WiFi LED Control">
+                    </div>
+                    <div class="project-content">
+                        <h3>1. WiFi LED Control</h3>
+                        <span class="project-badge basic">Basic</span>
+                        <p>Control LED via WiFi using ESP8266</p>
+                        <a href="projects/iot-wifi-led.html" class="btn-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/3b82f6/ffffff?text=2.+Temp+Monitor" alt="Temperature Monitor">
+                    </div>
+                    <div class="project-content">
+                        <h3>2. IoT Temperature Monitor</h3>
+                        <span class="project-badge basic">Basic</span>
+                        <p>Send temperature data to ThingSpeak cloud</p>
+                        <a href="projects/iot-temp-monitor.html" class="btn-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/3b82f6/ffffff?text=3.+BT+Door+Lock" alt="Bluetooth Door Lock">
+                    </div>
+                    <div class="project-content">
+                        <h3>3. Bluetooth Door Lock</h3>
+                        <span class="project-badge basic">Basic</span>
+                        <p>Control servo lock via Bluetooth</p>
+                        <a href="projects/iot-door-lock.html" class="btn-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/3b82f6/ffffff?text=4.+Smart+Fan" alt="Smart Fan">
+                    </div>
+                    <div class="project-content">
+                        <h3>4. IoT Smart Fan Control</h3>
+                        <span class="project-badge basic">Basic</span>
+                        <p>Auto-control fan based on temperature</p>
+                        <a href="projects/iot-smart-fan.html" class="btn-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/3b82f6/ffffff?text=5.+Light+Control" alt="Light Control">
+                    </div>
+                    <div class="project-content">
+                        <h3>5. Voice Controlled Lights</h3>
+                        <span class="project-badge basic">Basic</span>
+                        <p>Control lights with Google Assistant</p>
+                        <a href="projects/iot-voice-lights.html" class="btn-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/3b82f6/ffffff?text=6.+Soil+Monitor" alt="Soil Monitor">
+                    </div>
+                    <div class="project-content">
+                        <h3>6. Soil Moisture Monitor</h3>
+                        <span class="project-badge basic">Basic</span>
+                        <p>Monitor soil moisture on mobile app</p>
+                        <a href="projects/iot-soil-monitor.html" class="btn-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/3b82f6/ffffff?text=7.+Weather+Station" alt="Weather Station">
+                    </div>
+                    <div class="project-content">
+                        <h3>7. Mini Weather Station</h3>
+                        <span class="project-badge basic">Basic</span>
+                        <p>Display weather data on webpage</p>
+                        <a href="projects/iot-weather-station.html" class="btn-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/3b82f6/ffffff?text=8.+Motion+Alert" alt="Motion Alert">
+                    </div>
+                    <div class="project-content">
+                        <h3>8. PIR Motion Alert System</h3>
+                        <span class="project-badge basic">Basic</span>
+                        <p>Get smartphone alerts on motion detection</p>
+                        <a href="projects/iot-motion-alert.html" class="btn-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/3b82f6/ffffff?text=9.+Smart+Plug" alt="Smart Plug">
+                    </div>
+                    <div class="project-content">
+                        <h3>9. WiFi Smart Plug</h3>
+                        <span class="project-badge basic">Basic</span>
+                        <p>Control AC appliances remotely</p>
+                        <a href="projects/iot-smart-plug.html" class="btn-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/3b82f6/ffffff?text=10.+Door+Sensor" alt="Door Sensor">
+                    </div>
+                    <div class="project-content">
+                        <h3>10. IoT Door Sensor</h3>
+                        <span class="project-badge basic">Basic</span>
+                        <p>Get notifications when door opens</p>
+                        <a href="projects/iot-door-sensor.html" class="btn-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/3b82f6/ffffff?text=11.+Gas+Detector" alt="Gas Detector">
+                    </div>
+                    <div class="project-content">
+                        <h3>11. IoT Gas Leak Detector</h3>
+                        <span class="project-badge basic">Basic</span>
+                        <p>Send alerts on gas detection</p>
+                        <a href="projects/iot-gas-detector.html" class="btn-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/3b82f6/ffffff?text=12.+Water+Level" alt="Water Level">
+                    </div>
+                    <div class="project-content">
+                        <h3>12. Water Level Monitor</h3>
+                        <span class="project-badge basic">Basic</span>
+                        <p>Monitor water tank level online</p>
+                        <a href="projects/iot-water-level.html" class="btn-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/3b82f6/ffffff?text=13.+RFID+Access" alt="RFID Access">
+                    </div>
+                    <div class="project-content">
+                        <h3>13. IoT RFID Access System</h3>
+                        <span class="project-badge basic">Basic</span>
+                        <p>Log RFID entries to cloud database</p>
+                        <a href="projects/iot-rfid-access.html" class="btn-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/3b82f6/ffffff?text=14.+Plant+Monitor" alt="Plant Monitor">
+                    </div>
+                    <div class="project-content">
+                        <h3>14. Smart Plant Monitor</h3>
+                        <span class="project-badge basic">Basic</span>
+                        <p>Track plant health with sensors</p>
+                        <a href="projects/iot-plant-monitor.html" class="btn-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/3b82f6/ffffff?text=15.+Air+Quality" alt="Air Quality">
+                    </div>
+                    <div class="project-content">
+                        <h3>15. Air Quality Monitor</h3>
+                        <span class="project-badge basic">Basic</span>
+                        <p>Measure and display air quality index</p>
+                        <a href="projects/iot-air-quality.html" class="btn-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/3b82f6/ffffff?text=16.+Light+Sensor" alt="Light Sensor">
+                    </div>
+                    <div class="project-content">
+                        <h3>16. Auto Light System</h3>
+                        <span class="project-badge basic">Basic</span>
+                        <p>Turn lights on/off based on ambient light</p>
+                        <a href="projects/iot-auto-light.html" class="btn-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/3b82f6/ffffff?text=17.+Fire+Alert" alt="Fire Alert">
+                    </div>
+                    <div class="project-content">
+                        <h3>17. IoT Fire Detection System</h3>
+                        <span class="project-badge basic">Basic</span>
+                        <p>Send fire alerts to multiple devices</p>
+                        <a href="projects/iot-fire-alert.html" class="btn-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/3b82f6/ffffff?text=18.+Parking+Sensor" alt="Parking Sensor">
+                    </div>
+                    <div class="project-content">
+                        <h3>18. Smart Parking System</h3>
+                        <span class="project-badge basic">Basic</span>
+                        <p>Monitor parking space availability</p>
+                        <a href="projects/iot-parking.html" class="btn-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/3b82f6/ffffff?text=19.+Power+Monitor" alt="Power Monitor">
+                    </div>
+                    <div class="project-content">
+                        <h3>19. Energy Consumption Tracker</h3>
+                        <span class="project-badge basic">Basic</span>
+                        <p>Track power usage in real-time</p>
+                        <a href="projects/iot-power-monitor.html" class="btn-link">View Project →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/400x250/3b82f6/ffffff?text=20.+Buzzer+Alert" alt="Buzzer Alert">
+                    </div>
+                    <div class="project-content">
+                        <h3>20. IoT Remote Buzzer System</h3>
+                        <span class="project-badge basic">Basic</span>
+                        <p>Trigger buzzer alerts from anywhere</p>
+                        <a href="projects/iot-remote-buzzer.html" class="btn-link">View Project →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-footer">
+                <a href="iot-advanced.html" class="btn-primary">View Advanced Projects →</a>
+                <a href="iot.html" class="btn-secondary">Back to IoT Home</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Sudhar Embedded Academy</h3>
+                <p>Learn. Build. Innovate.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>📍 Paramakudi, Tamil Nadu</p>
+                <p>📞 6383655505</p>
+                <p>✉️ sudhersan505@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sudhar Embedded Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/theme.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>

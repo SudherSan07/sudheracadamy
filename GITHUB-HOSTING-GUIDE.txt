@@ -1,0 +1,131 @@
+====================================================================
+   SUDHAR EMBEDDED ACADEMY - GITHUB PAGES HOSTING GUIDE
+====================================================================
+
+This guide will help you host your complete website on GitHub Pages for FREE!
+
+====================================================================
+STEP 1: CREATE GITHUB ACCOUNT
+====================================================================
+
+1. Go to https://github.com
+2. Click "Sign up" and create a free account
+3. Verify your email address
+
+====================================================================
+STEP 2: CREATE NEW REPOSITORY
+====================================================================
+
+1. Click the "+" icon in top right corner
+2. Select "New repository"
+3. Name it: "sudhar-embedded-academy" (or any name you prefer)
+4. Select "Public" (required for free GitHub Pages)
+5. Click "Create repository"
+
+====================================================================
+STEP 3: UPLOAD YOUR WEBSITE FILES
+====================================================================
+
+Option A - Using Web Interface (Easiest):
+------------------------------------------
+1. On your repository page, click "uploading an existing file"
+2. Drag and drop ALL your website files:
+   - All HTML files (index.html, about.html, etc.)
+   - styles/ folder with CSS files
+   - scripts/ folder with JS files
+   - All other project folders and files
+3. Add commit message: "Initial website upload"
+4. Click "Commit changes"
+
+Option B - Using Git Command Line:
+-----------------------------------
+1. Open terminal/command prompt
+2. Navigate to your website folder
+3. Run these commands:
+
+   git init
+   git add .
+   git commit -m "Initial commit"
+   git remote add origin https://github.com/YOUR-USERNAME/sudhar-embedded-academy.git
+   git push -u origin main
+
+====================================================================
+STEP 4: ENABLE GITHUB PAGES
+====================================================================
+
+1. Go to repository Settings (gear icon)
+2. Click "Pages" in left sidebar
+3. Under "Source", select "main" branch
+4. Click "Save"
+5. Wait 1-2 minutes for deployment
+
+Your website will be live at:
+https://YOUR-USERNAME.github.io/sudhar-embedded-academy/
+
+====================================================================
+STEP 5: CUSTOM DOMAIN (OPTIONAL)
+====================================================================
+
+If you want your own domain (like www.sudharacademy.com):
+
+1. Buy a domain from GoDaddy, Namecheap, etc.
+2. In GitHub Pages settings, enter your custom domain
+3. In your domain registrar, add these DNS records:
+   - A Record: 185.199.108.153
+   - A Record: 185.199.109.153
+   - A Record: 185.199.110.153
+   - A Record: 185.199.111.153
+   - CNAME Record: YOUR-USERNAME.github.io
+4. Enable "Enforce HTTPS" in GitHub Pages settings
+
+====================================================================
+UPDATING YOUR WEBSITE
+====================================================================
+
+To update your website after hosting:
+
+1. Go to your repository on GitHub
+2. Navigate to the file you want to edit
+3. Click the pencil icon (Edit)
+4. Make your changes
+5. Click "Commit changes"
+6. Your site will update automatically in 1-2 minutes
+
+OR upload new files using the same process as Step 3
+
+====================================================================
+IMPORTANT NOTES
+====================================================================
+
+✓ Your website is 100% ready - no build process needed
+✓ All files use relative paths - will work on any hosting
+✓ GitHub Pages is FREE for public repositories
+✓ Your site gets automatic HTTPS security
+✓ Changes update within 1-2 minutes
+✓ Perfect for educational and portfolio websites
+
+====================================================================
+TROUBLESHOOTING
+====================================================================
+
+Problem: Website shows 404 error
+Solution: Make sure index.html is in the root folder
+
+Problem: Styles not loading
+Solution: Check that styles/ and scripts/ folders uploaded correctly
+
+Problem: Links not working
+Solution: Ensure all HTML files are in root folder, not subfolders
+
+Problem: Images not showing
+Solution: Verify image paths are relative (./images/) not absolute
+
+====================================================================
+NEED HELP?
+====================================================================
+
+GitHub Pages Documentation: https://docs.github.com/pages
+Contact: sudhersan505@gmail.com
+Phone: +91 9884775606
+
+====================================================================

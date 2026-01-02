@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Embedded Systems - Sudhar Embedded Academy</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/themes.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <div class="academy-logo">
+                    <svg class="logo-icon" viewBox="0 0 48 48" fill="none">
+                        <rect x="6" y="6" width="36" height="36" rx="4" stroke="currentColor" stroke-width="2.5" fill="none"/>
+                        <rect x="16" y="16" width="16" height="16" rx="2" fill="currentColor" opacity="0.2"/>
+                        <rect x="18" y="18" width="12" height="12" rx="1" stroke="currentColor" stroke-width="2" fill="none"/>
+                        <line x1="18" y1="10" x2="18" y2="16" stroke="currentColor" stroke-width="2"/>
+                        <line x1="24" y1="10" x2="24" y2="16" stroke="currentColor" stroke-width="2"/>
+                        <line x1="30" y1="10" x2="30" y2="16" stroke="currentColor" stroke-width="2"/>
+                        <line x1="18" y1="32" x2="18" y2="38" stroke="currentColor" stroke-width="2"/>
+                        <line x1="24" y1="32" x2="24" y2="38" stroke="currentColor" stroke-width="2"/>
+                        <line x1="30" y1="32" x2="30" y2="38" stroke="currentColor" stroke-width="2"/>
+                        <line x1="10" y1="18" x2="16" y2="18" stroke="currentColor" stroke-width="2"/>
+                        <line x1="10" y1="24" x2="16" y2="24" stroke="currentColor" stroke-width="2"/>
+                        <line x1="10" y1="30" x2="16" y2="30" stroke="currentColor" stroke-width="2"/>
+                        <line x1="32" y1="18" x2="38" y2="18" stroke="currentColor" stroke-width="2"/>
+                        <line x1="32" y1="24" x2="38" y2="24" stroke="currentColor" stroke-width="2"/>
+                        <line x1="32" y1="30" x2="38" y2="30" stroke="currentColor" stroke-width="2"/>
+                        <circle cx="24" cy="24" r="2" fill="currentColor"/>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <h1>Sudhar Embedded Academy</h1>
+                    <p class="logo-tagline">Learn. Build. Innovate.</p>
+                </div>
+            </div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="login.html" class="nav-link">Login</a>
+            </nav>
+            <div class="theme-toggle">
+                <button id="themeBtn" class="theme-btn" title="Change Theme">
+                    <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+                <div id="themeMenu" class="theme-menu hidden">
+                    <button class="theme-option" data-theme="light">Light</button>
+                    <button class="theme-option" data-theme="dark">Dark</button>
+                    <button class="theme-option" data-theme="gaming">Gaming</button>
+                    <button class="theme-option" data-theme="glassy">Glassy</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="topic-header">
+                <h2>Embedded Systems</h2>
+                <p class="hero-description">Learn embedded systems from basics to advanced with detailed projects, circuits, and code</p>
+                <div class="topic-nav">
+                    <a href="#components" class="topic-nav-link">Components</a>
+                    <a href="embedded-basic.html" class="topic-nav-link">Basic Projects (20)</a>
+                    <a href="embedded-advanced.html" class="topic-nav-link">Advanced Projects (50)</a>
+                </div>
+            </div>
+
+            <!-- Added components section with Google images -->
+            <section id="components" style="margin-bottom: 4rem;">
+                <h3 style="font-size: 2rem; font-weight: 700; margin-bottom: 2rem;">Microcontrollers & Components</h3>
+                <div class="component-grid">
+                    <div class="component-card">
+                        <img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.amazon.in%2FArduino-Uno-R3-Atmega328p-Atmega16u2%2Fdp%2FB008GRTSV6&psig=AOvVaw0fUmXx1YN3q-TZzL3_F_pC&ust=1738579394644000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCIDY-KPJ2YoDFQAAAAAdAAAAABAE" query="Arduino Uno board" class="component-image">
+                        <div class="component-info">
+                            <h3>Arduino Uno</h3>
+                            <p>Popular microcontroller board based on ATmega328P with 14 digital I/O pins and 6 analog inputs</p>
+                            <p><strong>Voltage:</strong> 5V | <strong>Clock:</strong> 16MHz</p>
+                        </div>
+                    </div>
+                    
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=180&width=280" query="ESP32 development board" class="component-image">
+                        <div class="component-info">
+                            <h3>ESP32</h3>
+                            <p>Wi-Fi and Bluetooth enabled microcontroller with dual-core processor</p>
+                            <p><strong>Voltage:</strong> 3.3V | <strong>Clock:</strong> 240MHz</p>
+                        </div>
+                    </div>
+
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=180&width=280" query="Raspberry Pi Pico microcontroller" class="component-image">
+                        <div class="component-info">
+                            <h3>Raspberry Pi Pico</h3>
+                            <p>Low-cost microcontroller board with RP2040 chip and flexible I/O</p>
+                            <p><strong>Voltage:</strong> 3.3V | <strong>Clock:</strong> 133MHz</p>
+                        </div>
+                    </div>
+
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=180&width=280" query="DHT11 temperature humidity sensor" class="component-image">
+                        <div class="component-info">
+                            <h3>DHT11 Sensor</h3>
+                            <p>Digital temperature and humidity sensor with calibrated output</p>
+                            <p><strong>Range:</strong> 0-50°C, 20-90% RH</p>
+                        </div>
+                    </div>
+
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=180&width=280" query="HC-SR04 ultrasonic sensor" class="component-image">
+                        <div class="component-info">
+                            <h3>HC-SR04</h3>
+                            <p>Ultrasonic distance sensor for measuring range from 2cm to 400cm</p>
+                            <p><strong>Voltage:</strong> 5V | <strong>Frequency:</strong> 40kHz</p>
+                        </div>
+                    </div>
+
+                    <div class="component-card">
+                        <img src="/placeholder.svg?height=180&width=280" query="PIR motion sensor module" class="component-image">
+                        <div class="component-info">
+                            <h3>PIR Sensor</h3>
+                            <p>Passive infrared sensor for detecting motion and presence</p>
+                            <p><strong>Range:</strong> 7m | <strong>Angle:</strong> 120°</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Updated basic projects section with link to full page -->
+            <section id="basic-projects" style="margin-bottom: 4rem;">
+                <h3 style="font-size: 2rem; font-weight: 700; margin-bottom: 2rem;">Basic Projects (Sample)</h3>
+                <div class="component-grid">
+                    <a href="projects/embedded-led-blink.html" class="component-card">
+                        <img src="/placeholder.svg?height=180&width=280" query="LED blinking circuit with Arduino" class="component-image">
+                        <div class="component-info">
+                            <h3>LED Blink</h3>
+                            <p>Learn the basics by making an LED blink with Arduino</p>
+                        </div>
+                    </a>
+
+                    <a href="project-traffic-light.html" class="component-card">
+                        <img src="/placeholder.svg?height=180&width=280" query="Traffic light system circuit" class="component-image">
+                        <div class="component-info">
+                            <h3>Traffic Light System</h3>
+                            <p>Create an automated traffic light controller</p>
+                        </div>
+                    </a>
+
+                    <a href="project-7segment.html" class="component-card">
+                        <img src="/placeholder.svg?height=180&width=280" query="7-segment display counter circuit" class="component-image">
+                        <div class="component-info">
+                            <h3>Digital Counter</h3>
+                            <p>Build a 0-9 counter using 7-segment display</p>
+                        </div>
+                    </a>
+                </div>
+                <div style="text-align: center; margin-top: 2rem;">
+                    <a href="embedded-basic.html" class="btn">View All 20 Basic Projects</a>
+                </div>
+            </section>
+
+            <!-- Updated advanced projects section with link to full page -->
+            <section id="advanced-projects">
+                <h3 style="font-size: 2rem; font-weight: 700; margin-bottom: 2rem;">Advanced Projects (Sample)</h3>
+                <div class="component-grid">
+                    <a href="project-smart-home.html" class="component-card">
+                        <img src="/placeholder.svg?height=180&width=280" query="Smart home automation system circuit" class="component-image">
+                        <div class="component-info">
+                            <h3>Smart Home System</h3>
+                            <p>IoT-based home automation with mobile control</p>
+                        </div>
+                    </a>
+
+                    <a href="project-weather-station.html" class="component-card">
+                        <img src="/placeholder.svg?height=180&width=280" query="Weather monitoring station circuit" class="component-image">
+                        <div class="component-info">
+                            <h3>Weather Station</h3>
+                            <p>Monitor temperature, humidity, and pressure in real-time</p>
+                        </div>
+                    </a>
+
+                    <a href="project-security-system.html" class="component-card">
+                        <img src="/placeholder.svg?height=180&width=280" query="Security alarm system circuit" class="component-image">
+                        <div class="component-info">
+                            <h3>Security Alarm</h3>
+                            <p>Motion detection security system with SMS alerts</p>
+                        </div>
+                    </a>
+                </div>
+                <div style="text-align: center; margin-top: 2rem;">
+                    <a href="embedded-advanced.html" class="btn">View All 50 Advanced Projects</a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Sudhar Embedded Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/theme.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>

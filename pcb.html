@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PCB Design - Sudhar Embedded Academy</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/themes.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40">
+                    <rect x="8" y="8" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" rx="2"/>
+                    <circle cx="12" cy="12" r="1.5" fill="currentColor"/>
+                    <circle cx="28" cy="12" r="1.5" fill="currentColor"/>
+                    <circle cx="12" cy="28" r="1.5" fill="currentColor"/>
+                    <circle cx="28" cy="28" r="1.5" fill="currentColor"/>
+                    <path d="M 12 12 L 20 20 M 28 12 L 20 20 M 20 20 L 12 28 M 20 20 L 28 28" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                </svg>
+                <span>Sudhar Embedded Academy</span>
+            </div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Enroll Now</a></li>
+            </ul>
+            <button class="theme-toggle" onclick="cycleTheme()" title="Change Theme">
+                <span class="theme-icon">🎨</span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="breadcrumb">
+            <a href="index.html">Home</a> / PCB Design
+        </div>
+
+        <section class="hero-section">
+            <h1 class="gradient-text">PCB Design</h1>
+            <p class="subtitle">Master professional circuit board design from schematic to manufacturing</p>
+        </section>
+
+        <section class="topic-intro">
+            <h2>Introduction to PCB Design</h2>
+            <p>Learn professional PCB design using industry-standard tools like KiCAD, Eagle, Altium Designer, and EasyEDA. Master the complete workflow from schematic capture to PCB layout, routing, and manufacturing preparation.</p>
+        </section>
+
+        <section class="components-section">
+            <h2>PCB Components & Tools</h2>
+            <div class="components-grid">
+                <div class="component-card">
+                    <div class="component-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); font-size: 3rem;">🖥️</div>
+                    <h3>Design Software</h3>
+                    <p><strong>KiCAD:</strong> Free and open-source PCB design suite</p>
+                    <p><strong>Eagle:</strong> Industry-standard from Autodesk</p>
+                    <p><strong>Altium Designer:</strong> Professional PCB design tool</p>
+                    <p><strong>EasyEDA:</strong> Online PCB design with integrated manufacturing</p>
+                </div>
+
+                <div class="component-card">
+                    <div class="component-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); font-size: 3rem;">📐</div>
+                    <h3>Design Rules</h3>
+                    <p><strong>Trace Width:</strong> Current carrying capacity calculations</p>
+                    <p><strong>Clearance:</strong> Minimum spacing between conductors</p>
+                    <p><strong>Via Size:</strong> Through-hole connections between layers</p>
+                    <p><strong>DRC:</strong> Design Rule Check for manufacturing compatibility</p>
+                </div>
+
+                <div class="component-card">
+                    <div class="component-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); font-size: 3rem;">🔌</div>
+                    <h3>PCB Types</h3>
+                    <p><strong>Single Layer:</strong> Basic circuits with one copper layer</p>
+                    <p><strong>Double Layer:</strong> Complex circuits with top and bottom layers</p>
+                    <p><strong>Multi-Layer:</strong> 4, 6, 8+ layers for advanced designs</p>
+                    <p><strong>Flex PCB:</strong> Flexible circuits for wearables</p>
+                </div>
+
+                <div class="component-card">
+                    <div class="component-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); font-size: 3rem;">⚡</div>
+                    <h3>Manufacturing</h3>
+                    <p><strong>Gerber Files:</strong> Industry standard manufacturing format</p>
+                    <p><strong>BOM:</strong> Bill of Materials for component ordering</p>
+                    <p><strong>Pick & Place:</strong> Assembly coordinates for automated manufacturing</p>
+                    <p><strong>Panelization:</strong> Multiple PCBs on one panel</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects-preview">
+            <h2>Basic PCB Projects (20 Projects)</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>LED Blinker PCB</h3>
+                    <p>Simple 555 timer-based LED flasher circuit board design</p>
+                </div>
+                <div class="project-card">
+                    <h3>Arduino Uno Shield</h3>
+                    <p>Custom shield PCB with sensors and display</p>
+                </div>
+                <div class="project-card">
+                    <h3>Power Supply PCB</h3>
+                    <p>5V/3.3V regulated power supply board</p>
+                </div>
+            </div>
+            <a href="pcb-basic.html" class="btn-secondary">View All Basic Projects</a>
+        </section>
+
+        <section class="projects-preview">
+            <h2>Advanced PCB Projects (50 Projects)</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>4-Layer ARM Cortex Board</h3>
+                    <p>Professional STM32 development board with USB, SD card</p>
+                </div>
+                <div class="project-card">
+                    <h3>RF Module Design</h3>
+                    <p>High-frequency PCB with impedance matching</p>
+                </div>
+                <div class="project-card">
+                    <h3>IoT Gateway PCB</h3>
+                    <p>Multi-protocol gateway with WiFi, BLE, LoRa</p>
+                </div>
+            </div>
+            <a href="pcb-advanced.html" class="btn-secondary">View All Advanced Projects</a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Sudhar Embedded Academy. All rights reserved.</p>
+            <p class="tagline">Learn. Build. Innovate.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/theme.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>

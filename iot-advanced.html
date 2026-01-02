@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IoT Advanced Projects - Sudhar Embedded Academy</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/themes.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40">
+                    <rect x="8" y="8" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" rx="2"/>
+                    <circle cx="12" cy="12" r="1.5" fill="currentColor"/>
+                    <circle cx="28" cy="12" r="1.5" fill="currentColor"/>
+                    <circle cx="12" cy="28" r="1.5" fill="currentColor"/>
+                    <circle cx="28" cy="28" r="1.5" fill="currentColor"/>
+                    <path d="M 12 12 L 20 20 M 28 12 L 20 20 M 20 20 L 12 28 M 20 20 L 28 28" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                </svg>
+                <span>Sudhar Embedded Academy</span>
+            </div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Enroll Now</a></li>
+            </ul>
+            <button class="theme-toggle" onclick="cycleTheme()" title="Change Theme">
+                <span class="theme-icon">🎨</span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="breadcrumb">
+            <a href="index.html">Home</a> / <a href="iot.html">IoT</a> / Advanced Projects
+        </div>
+
+        <section class="hero-section">
+            <h1 class="gradient-text">IoT Advanced Projects</h1>
+            <p class="subtitle">Master complex IoT systems with cloud integration, AI, and real-world applications</p>
+        </section>
+
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image">📡</div>
+                <h3>Smart Home Automation System</h3>
+                <p>Complete home automation with voice control, mobile app, and cloud dashboard</p>
+                <a href="projects/iot-smart-home.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🌾</div>
+                <h3>IoT Based Smart Agriculture</h3>
+                <p>Automated irrigation with soil moisture, weather monitoring and crop prediction</p>
+                <a href="projects/iot-agriculture.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🏭</div>
+                <h3>Industrial IoT Monitoring</h3>
+                <p>Real-time machine monitoring, predictive maintenance and data analytics</p>
+                <a href="projects/iot-industrial.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🚗</div>
+                <h3>Smart Vehicle Tracking System</h3>
+                <p>GPS tracking, geo-fencing, driver behavior analysis with cloud backend</p>
+                <a href="projects/iot-vehicle-tracking.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🏥</div>
+                <h3>Healthcare IoT System</h3>
+                <p>Patient monitoring, vital signs tracking, emergency alerts to doctors</p>
+                <a href="projects/iot-healthcare.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🔐</div>
+                <h3>Smart Security System with AI</h3>
+                <p>Face recognition, object detection, intrusion alerts with cloud storage</p>
+                <a href="projects/iot-ai-security.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">⚡</div>
+                <h3>Smart Energy Management</h3>
+                <p>Real-time power consumption monitoring, load balancing and cost optimization</p>
+                <a href="projects/iot-energy.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🌡️</div>
+                <h3>Industrial Environment Monitoring</h3>
+                <p>Multi-sensor network for temperature, humidity, gas detection in factories</p>
+                <a href="projects/iot-environment.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🚰</div>
+                <h3>Smart Water Management System</h3>
+                <p>Water quality monitoring, leak detection, automated distribution control</p>
+                <a href="projects/iot-water.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🌆</div>
+                <h3>Smart City Infrastructure</h3>
+                <p>Street lighting control, traffic management, waste management integration</p>
+                <a href="projects/iot-smart-city.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🏪</div>
+                <h3>Retail IoT Analytics</h3>
+                <p>Customer tracking, inventory management, smart checkout system</p>
+                <a href="projects/iot-retail.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🌐</div>
+                <h3>Mesh Network Communication</h3>
+                <p>ESP-NOW mesh network for long-range device-to-device communication</p>
+                <a href="projects/iot-mesh-network.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🤖</div>
+                <h3>IoT Robot Control via Cloud</h3>
+                <p>Remote robot control, video streaming, autonomous navigation</p>
+                <a href="projects/iot-robot-control.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">📊</div>
+                <h3>Big Data Analytics Platform</h3>
+                <p>Collect sensor data at scale, process with ML, visualize insights</p>
+                <a href="projects/iot-big-data.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🔔</div>
+                <h3>Multi-Channel Alert System</h3>
+                <p>SMS, email, push notifications, telegram integration for critical alerts</p>
+                <a href="projects/iot-alert-system.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🎮</div>
+                <h3>IoT Gaming Controller</h3>
+                <p>Custom game controller with haptic feedback and cloud leaderboard</p>
+                <a href="projects/iot-gaming.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🐾</div>
+                <h3>Pet Monitoring System</h3>
+                <p>Automated feeding, activity tracking, health monitoring for pets</p>
+                <a href="projects/iot-pet-monitor.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🎵</div>
+                <h3>Smart Audio System</h3>
+                <p>Multi-room audio control, voice assistant integration, streaming</p>
+                <a href="projects/iot-audio.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🌤️</div>
+                <h3>Weather Prediction Station</h3>
+                <p>Advanced weather monitoring with ML-based prediction algorithms</p>
+                <a href="projects/iot-weather-prediction.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🔋</div>
+                <h3>Battery Management System</h3>
+                <p>Smart BMS with cell balancing, SOC estimation, cloud monitoring</p>
+                <a href="projects/iot-battery-management.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🏢</div>
+                <h3>Building Management System</h3>
+                <p>Complete BMS for HVAC, lighting, access control automation</p>
+                <a href="projects/iot-building-management.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🚜</div>
+                <h3>Precision Farming System</h3>
+                <p>GPS-guided farming equipment, yield mapping, variable rate application</p>
+                <a href="projects/iot-precision-farming.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">💧</div>
+                <h3>Aquaponics Automation</h3>
+                <p>Complete aquaponics monitoring and control with pH, temperature, nutrients</p>
+                <a href="projects/iot-aquaponics.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🏋️</div>
+                <h3>Smart Gym Equipment</h3>
+                <p>Exercise tracking, form analysis, personalized workout plans</p>
+                <a href="projects/iot-gym.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">📚</div>
+                <h3>Smart Library Management</h3>
+                <p>RFID book tracking, automated check-in/out, reading analytics</p>
+                <a href="projects/iot-library.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🚁</div>
+                <h3>Drone Fleet Management</h3>
+                <p>Multi-drone coordination, live telemetry, autonomous missions</p>
+                <a href="projects/iot-drone-fleet.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🎰</div>
+                <h3>Vending Machine IoT</h3>
+                <p>Smart vending with cashless payment, inventory tracking, remote management</p>
+                <a href="projects/iot-vending.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🔬</div>
+                <h3>Laboratory Automation</h3>
+                <p>Automated experiment monitoring, data logging, safety systems</p>
+                <a href="projects/iot-lab-automation.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🎬</div>
+                <h3>Smart Theater System</h3>
+                <p>Automated lighting, sound, projector control for home theaters</p>
+                <a href="projects/iot-theater.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🌊</div>
+                <h3>Ocean Buoy Monitoring</h3>
+                <h3>Ocean Buoy Monitoring</h3>
+                <p>Remote ocean monitoring with satellite communication and solar power</p>
+                <a href="projects/iot-ocean-buoy.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🏗️</div>
+                <h3>Construction Site Monitoring</h3>
+                <p>Worker safety tracking, equipment monitoring, progress reporting</p>
+                <a href="projects/iot-construction.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🍕</div>
+                <h3>Restaurant Kitchen Automation</h3>
+                <p>Order management, inventory tracking, food safety monitoring</p>
+                <a href="projects/iot-restaurant.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🚦</div>
+                <h3>Adaptive Traffic Control</h3>
+                <p>AI-based traffic light control, congestion prediction, emergency vehicle priority</p>
+                <a href="projects/iot-traffic-adaptive.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🌲</div>
+                <h3>Forest Fire Detection</h3>
+                <p>Wireless sensor network for early fire detection with satellite alerts</p>
+                <a href="projects/iot-fire-detection.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">⛽</div>
+                <h3>Smart Fuel Station</h3>
+                <p>Automated fuel dispensing, payment, inventory management system</p>
+                <a href="projects/iot-fuel-station.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🎓</div>
+                <h3>Smart Classroom System</h3>
+                <p>Attendance tracking, interactive learning, environment control automation</p>
+                <a href="projects/iot-classroom.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🏊</div>
+                <h3>Pool Automation System</h3>
+                <p>pH control, temperature regulation, chemical dosing, filtration automation</p>
+                <a href="projects/iot-pool.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">📦</div>
+                <h3>Supply Chain Tracking</h3>
+                <p>End-to-end logistics tracking with blockchain integration</p>
+                <a href="projects/iot-supply-chain.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🏭</div>
+                <h3>Factory Digital Twin</h3>
+                <p>Real-time 3D factory simulation with live sensor data integration</p>
+                <a href="projects/iot-digital-twin.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🌍</div>
+                <h3>Environmental Pollution Monitoring</h3>
+                <p>City-wide air quality, noise, water pollution monitoring network</p>
+                <a href="projects/iot-pollution.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🚪</div>
+                <h3>Biometric Access Control</h3>
+                <p>Fingerprint, face, iris recognition for multi-level security</p>
+                <a href="projects/iot-biometric.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🎨</div>
+                <h3>Museum Exhibition IoT</h3>
+                <p>Interactive displays, visitor analytics, artifact preservation monitoring</p>
+                <a href="projects/iot-museum.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🔌</div>
+                <h3>Smart Grid Integration</h3>
+                <p>Renewable energy integration, demand response, grid stability monitoring</p>
+                <a href="projects/iot-smart-grid.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🏥</div>
+                <h3>Hospital Asset Tracking</h3>
+                <p>Real-time location of medical equipment, staff, patients using RFID/BLE</p>
+                <a href="projects/iot-hospital-tracking.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🚢</div>
+                <h3>Maritime IoT System</h3>
+                <p>Ship monitoring, cargo tracking, predictive maintenance for vessels</p>
+                <a href="projects/iot-maritime.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🎪</div>
+                <h3>Event Management IoT</h3>
+                <p>Crowd management, ticketing, safety monitoring for large events</p>
+                <a href="projects/iot-event.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">⚙️</div>
+                <h3>Vibration Analysis System</h3>
+                <p>Predictive maintenance using vibration sensors and FFT analysis</p>
+                <a href="projects/iot-vibration.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🌐</div>
+                <h3>LoRaWAN Network Deployment</h3>
+                <p>Complete LoRaWAN infrastructure for long-range IoT applications</p>
+                <a href="projects/iot-lorawan.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🔐</div>
+                <h3>Blockchain IoT Integration</h3>
+                <p>Secure device authentication and data integrity using blockchain</p>
+                <a href="projects/iot-blockchain.html" class="btn-primary">View Project</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">🚀</div>
+                <h3>Edge Computing Platform</h3>
+                <p>Deploy ML models on edge devices for real-time processing</p>
+                <a href="projects/iot-edge-computing.html" class="btn-primary">View Project</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Sudhar Embedded Academy. All rights reserved.</p>
+            <p class="tagline">Learn. Build. Innovate.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/theme.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>
