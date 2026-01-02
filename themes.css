@@ -1,0 +1,92 @@
+/* Dark Theme */
+body.dark {
+  --background: #0a0a0a;
+  --foreground: #fafafa;
+  --card: #171717;
+  --card-foreground: #fafafa;
+  --primary: #60a5fa;
+  --primary-foreground: #0a0a0a;
+  --secondary: #262626;
+  --secondary-foreground: #fafafa;
+  --muted: #262626;
+  --muted-foreground: #a1a1aa;
+  --accent: #262626;
+  --accent-foreground: #fafafa;
+  --border: #262626;
+  --input: #262626;
+  --ring: #60a5fa;
+}
+
+/* Gaming Theme */
+body.gaming {
+  --background: #0d0a1a;
+  --foreground: #f0e6ff;
+  --card: #15112b;
+  --card-foreground: #f0e6ff;
+  --primary: #e879f9;
+  --primary-foreground: #0d0a1a;
+  --secondary: #1f1838;
+  --secondary-foreground: #f0e6ff;
+  --muted: #1f1838;
+  --muted-foreground: #c4b5fd;
+  --accent: #22d3ee;
+  --accent-foreground: #0d0a1a;
+  --border: #3b2670;
+  --input: #1f1838;
+  --ring: #e879f9;
+}
+
+body.gaming * {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body.gaming .topic-card:hover,
+body.gaming .component-card:hover,
+body.gaming .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(232, 121, 249, 0.5);
+}
+
+body.gaming .topic-card:hover .topic-gradient {
+  opacity: 0.3;
+}
+
+/* Glassy Theme */
+body.glassy {
+  --background: #e8f0ff;
+  --foreground: #1a1a2e;
+  --card: rgba(255, 255, 255, 0.7);
+  --card-foreground: #1a1a2e;
+  --primary: #4169e1;
+  --primary-foreground: #ffffff;
+  --secondary: rgba(230, 240, 255, 0.8);
+  --secondary-foreground: #1a1a2e;
+  --muted: rgba(230, 240, 255, 0.6);
+  --muted-foreground: #4a5568;
+  --accent: rgba(230, 240, 255, 0.8);
+  --accent-foreground: #1a1a2e;
+  --border: rgba(200, 220, 240, 0.4);
+  --input: rgba(240, 245, 255, 0.7);
+  --ring: #4169e1;
+  background-image: url("https://images.unsplash.com/photo-1557683316-973673baf926?w=1920&q=80");
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+}
+
+body.glassy .header,
+body.glassy .topic-card,
+body.glassy .component-card,
+body.glassy .project-section,
+body.glassy .form-container,
+body.glassy .about-section {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+body.glassy .topic-card:hover,
+body.glassy .component-card:hover {
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
